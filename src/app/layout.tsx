@@ -7,6 +7,7 @@ import {
   dmSerifSans,
   storyScript,
 } from "@/lib/fonts";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Shivang Mishra | AI & Full Stack Developer",
@@ -56,6 +57,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} ${bebasNeue.variable} ${dmSerifSans.variable} ${storyScript.variable} antialiased bg-[#f7f6f2]`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
