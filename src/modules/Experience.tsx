@@ -24,10 +24,9 @@ const experiences: ExperienceItem[] = [
     role: "AI Product Intern",
     period: "May 2026 – Aug 2026",
     points: [
-      "Executed end-to-end testing of AI healthcare chatbot systems, uncovering conversational failures, workflow bottlenecks, and response-quality issues.",
-      "Analyzed chatbot behavior across diverse user scenarios, identifying hallucinations, context-retention problems, and recommendation inaccuracies.",
-      "Implemented structured AI response validation, parsing, and workflow orchestration to improve reliability.",
-      "Conducted research and validation for the Mood Domain Recommendation System, evaluating recommendation quality, user relevance, and potential improvement areas.",
+      "Architected scalable backend services using Node.js and Python to integrate OpenAI and Anthropic APIs, engineering healthcare-focused AI workflows to ensure reliable frontend integration.",
+      "Engineered a robust data ingestion and web scraping pipeline to systematically parse nested website architectures, automating structured knowledge extraction across enterprise EAP and POSH service hubs.",
+      "Researched and benchmarked enterprise AI platforms including Wysa and Lyra, evaluating LLM deployment strategies, privacy constraints, and product capabilities to recommend scalable AI architecture for future platform development.",
     ],
     company: {
       name: "Resilience Health Pvt Ltd (Silver Oak Health)",
@@ -46,8 +45,6 @@ const experiences: ExperienceItem[] = [
       "Investigated workforce displacement, productivity shifts, and economic sustainability challenges arising from large-scale AI automation.",
 
       "Co-authored the research manuscript 'The Self-Limiting Dynamics of AI Automation', currently under review for publication.",
-
-      "Applied agent-based modelling techniques to analyze interactions between automated systems, labor markets, and economic sustainability.",
     ],
     company: {
       name: "VIT Bhopal University",
@@ -61,18 +58,16 @@ const experiences: ExperienceItem[] = [
     role: "Web Development Intern",
     period: "Jul 2025 – Aug 2025",
     points: [
-      "Launched the official educational platform using HTML5, CSS3, and JavaScript, delivering a complete course catalog and student portal.",
+      "Launched the official educational platform using HTML5, CSS3, and JavaScript, delivering a full course catalog and user portal.",
 
-      "Built an interactive registration workflow with real-time validation, reducing form abandonment by 20% and increasing registrations by 7%.",
+      "Programmed an interactive registration flow with real-time validation, decreasing form abandonment by 20% and boosting registrations by 7%",
 
-      "Optimized Core Web Vitals through performance-focused improvements, achieving a 75th percentile load time of 2.01 seconds.",
-
-      "Enhanced user experience across desktop and mobile devices through responsive design and frontend optimization.",
+      "Optimized Core Web Vitals, achieving a 75th percentile load time of 2.01s across devices by implementing lazy-loading techniques. ",
     ],
     company: {
       name: "SSB Excellence",
       location: "Remote",
-      logo: "/logos/RFB_SSB.png",
+      logo: "/logos/SSB_Excellence.png",
     },
   },
 
@@ -86,13 +81,11 @@ const experiences: ExperienceItem[] = [
       "Created course listing modules and contact form workflows; added student testimonial carousel, boosted time-on-page by 25%.",
 
       "Reduced page load time by 35% through lazy-loading images & cleaning up unused CSS, fixed layout bugs across Chrome and Firefox.",
-
-      "Enhanced user experience across desktop and mobile devices through responsive design and frontend optimization.",
     ],
     company: {
-      name: "SSB Excellence",
+      name: "RFB SSB",
       location: "Remote",
-      logo: "/logos/SSB_Excellence.png",
+      logo: "/logos/RFB_SSB.png",
     },
   },
 ];
