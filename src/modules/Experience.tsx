@@ -22,7 +22,7 @@ const experiences: ExperienceItem[] = [
   {
     id: "exp-resilience",
     role: "AI Product Intern",
-    period: "May 2026 – Present",
+    period: "May 2026 – Aug 2026",
     points: [
       "Executed end-to-end testing of AI healthcare chatbot systems, uncovering conversational failures, workflow bottlenecks, and response-quality issues.",
       "Analyzed chatbot behavior across diverse user scenarios, identifying hallucinations, context-retention problems, and recommendation inaccuracies.",
@@ -66,6 +66,26 @@ const experiences: ExperienceItem[] = [
       "Built an interactive registration workflow with real-time validation, reducing form abandonment by 20% and increasing registrations by 7%.",
 
       "Optimized Core Web Vitals through performance-focused improvements, achieving a 75th percentile load time of 2.01 seconds.",
+
+      "Enhanced user experience across desktop and mobile devices through responsive design and frontend optimization.",
+    ],
+    company: {
+      name: "SSB Excellence",
+      location: "Remote",
+      logo: "/logos/RFB_SSB.png",
+    },
+  },
+
+  {
+    id: "exp-rfb",
+    role: "Web Development Intern",
+    period: "Apr 2025 – May 2025",
+    points: [
+      "Designed and launched the institution’s site, including Courses, About Us, Success Stories, Contact, achieving a mobile-friendly layout within 4 weeks.",
+
+      "Created course listing modules and contact form workflows; added student testimonial carousel, boosted time-on-page by 25%.",
+
+      "Reduced page load time by 35% through lazy-loading images & cleaning up unused CSS, fixed layout bugs across Chrome and Firefox.",
 
       "Enhanced user experience across desktop and mobile devices through responsive design and frontend optimization.",
     ],
